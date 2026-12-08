@@ -1,0 +1,2 @@
+/* QUICK EDIT: update these details for your venue. */
+window.VENUE_CONFIG={name:"Golden Fairy Resort",phoneDisplay:"+91 77049 77477",phone:"+917704977477",whatsapp:"917704977477",email:"hello@goldenfairy.in",address:"Porter Ganj, Lucknow Road, Gonda, Uttar Pradesh 271001, India",googleMaps:"https://maps.app.goo.gl/YPweh9NmELqQYKr46",mapEmbed:"https://maps.google.com/maps?q=Porter%20Ganj%2C%20Gonda%2C%20Uttar%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed"};
